@@ -1,0 +1,7 @@
+- L12  out_L12/L12_accepted.txt  lines=50001  sha256=25907481dc847d92f1ed568aaf6cd08c662aeb4b3e2cfc566d5fcf5cda863095  wall_seconds=345  recorded 2026-12-26 15:25:22 CST
+- L14  out_L14/L14_accepted.txt  lines=50001  sha256=d67eb918576a96599c2cfd1f37150b610f1323980f2e425674a346e21749661d  wall_seconds=394  recorded 2026-12-26 15:31:56 CST
+- L16  out_L16/L16_accepted.txt  lines=50001  sha256=235468804bf463e73aaa5e9a355863d673f48abfeb8318e73fbd19a7125772a5  wall_seconds=481  recorded 2026-12-26 15:39:57 CST
+- L18  out_L18/L18_accepted.txt  lines=50001  sha256=4b4a92b66ec382e6697bd81dfa330952e87deecfc54b16c25cdc17edc21e1271  wall_seconds=793  recorded 2026-12-26 15:53:10 CST
+- L20  out_L20/L20_accepted.txt  lines=50001  sha256=994ac9b8ef9e198a0cc8b1f095c478720a99a297cdebcb1ced896e2e5b579165  wall_seconds=2189  recorded 2026-12-26 16:29:39 CST
+- H21  out_H21/H21_accepted.txt  lines=50001  sha256=727f50752a887c75dc6424920d1032474245e3c6c1e21be6932237299a47cf4b  wall_seconds=2821  recorded 2026-12-26 18:53:04 CST
+- H22  out_H22/H22_accepted.txt  lines=50001  sha256=dd3419a90144520daf40709b11d5fad78eea75ac0da87ae5cc7c55749af91b39  wall_seconds=10799  recorded 2026-12-26 21:53:03 CST

@@ -1,0 +1,12 @@
+# FREEZE RECORD, PREREG ZC-1
+- Frozen: 2026-12-26 13:14 CT (2026-12-26T19:14Z), before any production zero was made and before any statistic under ZC-1.
+- Receipt: this file and the prereg are uploaded to Dropbox /Nooner results/zero_computer_2026-12-26/ before production starts; the upload time is the receipt.
+- Prereg PREREG_SELF_COMPUTED_ZEROS_BLIP_FROZEN_2026-12-26.md: sha256 342869349c2facfd344660d96a7212b670cebce219f9b8b08c272cba69596ea6 (10,791 bytes, whole file).
+- Engine: FLINT git commit 8bc527284acdccee3724a7a9bd7b371f1c1fa176 (3.7.0-dev), configure --disable-static --enable-avx2=no.
+- code/zf.c 36f9697078be83c6025305a0342af45a44174d8f5f633479fafd6ae771bc4dd9
+- code/prod.py 5d4d9d17f848206d176398adb599374e25d060050a2e83e5fcfc1693ac6e665b
+- code/cmp_detail.py 9046586ba7a4240761dec240c595f2c265f1735f2a8b0965ad6d669fa212923f
+- code/cmp_odlyzko.py 0363bfeeb1791441e10b8e6a0261976a30aed212ce7b60806287458c1ba92e24
+- code/BUILD_FLINT.md 4b49ee83e047b1e2d7fcace6f0774a8524d1551e1c4a7d6b4b0997f2f32cf821
+- Governing record: PREREG_ODLYZKO_HIGH_TABLES_FROZEN_2026-12-23.md (body ee42a48b6150d669ab9cc578862d7c7656befa734f7540c9ee8163f7f50042a9), unchanged and still NOT RUN; FINDINGS_CLAUDE_ADVERSARIAL_BLIP_NOTE_2026-12-26.md item 3; RESULTS_BLIP_CONTROL_CHECK_2026-12-26.md (verdict DISCLOSE ONLY).
+- Part 2 (the read driver's sha256 and environment) is written before the read fires, per prereg section 8.

@@ -10,8 +10,9 @@ This repository holds the public record of a preregistered computation program: 
 - 10.5281/zenodo.25671377 — "The Zeros Cast: A Per-Address Read of the First Two Million Riemann Zeros — Method and Full Record"
 - 10.5281/zenodo.25703132 — "Seven windows of proven zeros of the Riemann zeta function, and a proof check of Odlyzko's highest tables"
 - 10.5281/zenodo.25726045 — "The 10^22 blip, read on proven zeros: a preregistered correct negative"
+- 10.5281/zenodo.25854662 — "Proven zeros at index 10^23 + 1, 10^24 + 1 and 10^25 + 1, and their preregistered reads"
 
-A fifth paper (the three-height program, H23–H25) is in preparation; its publication is paused until its internal review gates clear.
+The fifth paper (the three-height program, H23–H25) was published on December 31, 2026, after its internal review gates cleared. Its full deposit — the production folder, both preregistrations' reads, the C4 checks, the precision erratum and the 60-digit number-variance tables, 111 files under a sha256 manifest — accompanies it on Zenodo.
 
 ## The headline record
 
